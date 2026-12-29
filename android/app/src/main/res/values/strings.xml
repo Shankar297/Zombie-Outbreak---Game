@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KidsArtStudio</string>
+    <string name="title_activity_main">KidsArtStudio</string>
+    <string name="package_name">com.kidsartstudio.app</string>
+    <string name="custom_url_scheme">com.kidsartstudio.app</string>
+</resources>

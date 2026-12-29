@@ -1,0 +1,27 @@
+{
+  "generic": [
+    "Hello! How are you?",
+    "I'm hungry.",
+    "Can you give me some water?",
+    "Please play with me.",
+    "Thank you!",
+    "I'm sleepy.",
+    "I love you!",
+    "Let's be best friends!",
+    "Do you want to see a trick?",
+    "Yawn... I need a nap.",
+    "Yay! This is fun!"
+  ],
+  "daily": {
+    "1": "Hello new friend! Welcome to my room!",
+    "2": "Day 2! I'm so excited to play again.",
+    "3": "Wow, day 3 already? Time flies when we're having fun.",
+    "4": "Today is Day 4. Thank you for visiting me!",
+    "5": "Happy Day 5! I feel so loved.",
+    "10": "Happy Day 10! We are officially best friends.",
+    "15": "Halfway there! Day 15 is going to be great.",
+    "20": "Day 20! You're taking such good care of me.",
+    "25": "Five days left in our journey! Let's make them count.",
+    "30": "Day 30! Thank you for taking such good care of me for a whole month!"
+  }
+}

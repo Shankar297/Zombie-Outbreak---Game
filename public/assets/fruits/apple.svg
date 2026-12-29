@@ -1,0 +1,6 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple Apple -->
+  <path id="body" d="M50,85 C20,85 10,50 30,30 C40,20 50,30 50,30 C50,30 60,20 70,30 C90,50 80,85 50,85 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <path id="stem" d="M50,30 Q55,15 65,10" fill="none" stroke="black" stroke-width="2"/>
+  <path id="leaf" d="M60,20 C70,10 85,20 75,30 C65,40 50,30 60,20 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+</svg>

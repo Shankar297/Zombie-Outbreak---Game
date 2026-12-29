@@ -1,0 +1,326 @@
+{
+  "categories": [
+    {
+      "id": "animals",
+      "title": "Animals",
+      "icon": "🦁",
+      "color": "bg-orange-400"
+    },
+    {
+      "id": "space",
+      "title": "Space",
+      "icon": "🚀",
+      "color": "bg-indigo-500"
+    },
+    {
+      "id": "nature",
+      "title": "Nature",
+      "icon": "🌳",
+      "color": "bg-emerald-500"
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "icon": "🚗",
+      "color": "bg-red-500"
+    }
+  ],
+  "items": {
+    "animals": [
+      {
+        "id": "img_1",
+        "title": "Easy 1",
+        "image": "/data/animals/easy/animals_easy_1.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_2",
+        "title": "Easy 2",
+        "image": "/data/animals/easy/animals_easy_2.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_3",
+        "title": "Easy 3",
+        "image": "/data/animals/easy/animals_easy_3.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_4",
+        "title": "Easy 4",
+        "image": "/data/animals/easy/animals_easy_4.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_5",
+        "title": "Medium 1",
+        "image": "/data/animals/medium/animals_medium_1.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_6",
+        "title": "Medium 2",
+        "image": "/data/animals/medium/animals_medium_2.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_7",
+        "title": "Medium 3",
+        "image": "/data/animals/medium/animals_medium_3.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_8",
+        "title": "Medium 4",
+        "image": "/data/animals/medium/animals_medium_4.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_9",
+        "title": "Hard 1",
+        "image": "/data/animals/hard/animals_hard_1.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_10",
+        "title": "Hard 2",
+        "image": "/data/animals/hard/animals_hard_2.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_11",
+        "title": "Hard 3",
+        "image": "/data/animals/hard/animals_hard_3.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_12",
+        "title": "Hard 4",
+        "image": "/data/animals/hard/animals_hard_4.svg",
+        "difficulty": "hard"
+      }
+    ],
+    "space": [
+      {
+        "id": "img_13",
+        "title": "Easy 1",
+        "image": "/data/space/easy/space_easy_1.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_14",
+        "title": "Easy 2",
+        "image": "/data/space/easy/space_easy_2.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_15",
+        "title": "Easy 3",
+        "image": "/data/space/easy/space_easy_3.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_16",
+        "title": "Easy 4",
+        "image": "/data/space/easy/space_easy_4.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_17",
+        "title": "Medium 1",
+        "image": "/data/space/medium/space_medium_1.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_18",
+        "title": "Medium 2",
+        "image": "/data/space/medium/space_medium_2.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_19",
+        "title": "Medium 3",
+        "image": "/data/space/medium/space_medium_3.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_20",
+        "title": "Medium 4",
+        "image": "/data/space/medium/space_medium_4.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_21",
+        "title": "Hard 1",
+        "image": "/data/space/hard/space_hard_1.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_22",
+        "title": "Hard 2",
+        "image": "/data/space/hard/space_hard_2.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_23",
+        "title": "Hard 3",
+        "image": "/data/space/hard/space_hard_3.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_24",
+        "title": "Hard 4",
+        "image": "/data/space/hard/space_hard_4.svg",
+        "difficulty": "hard"
+      }
+    ],
+    "nature": [
+      {
+        "id": "img_25",
+        "title": "Easy 1",
+        "image": "/data/nature/easy/nature_easy_1.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_26",
+        "title": "Easy 2",
+        "image": "/data/nature/easy/nature_easy_2.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_27",
+        "title": "Easy 3",
+        "image": "/data/nature/easy/nature_easy_3.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_28",
+        "title": "Easy 4",
+        "image": "/data/nature/easy/nature_easy_4.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_29",
+        "title": "Medium 1",
+        "image": "/data/nature/medium/nature_medium_1.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_30",
+        "title": "Medium 2",
+        "image": "/data/nature/medium/nature_medium_2.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_31",
+        "title": "Medium 3",
+        "image": "/data/nature/medium/nature_medium_3.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_32",
+        "title": "Medium 4",
+        "image": "/data/nature/medium/nature_medium_4.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_33",
+        "title": "Hard 1",
+        "image": "/data/nature/hard/nature_hard_1.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_34",
+        "title": "Hard 2",
+        "image": "/data/nature/hard/nature_hard_2.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_35",
+        "title": "Hard 3",
+        "image": "/data/nature/hard/nature_hard_3.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_36",
+        "title": "Hard 4",
+        "image": "/data/nature/hard/nature_hard_4.svg",
+        "difficulty": "hard"
+      }
+    ],
+    "transport": [
+      {
+        "id": "img_37",
+        "title": "Easy 1",
+        "image": "/data/transport/easy/transport_easy_1.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_38",
+        "title": "Easy 2",
+        "image": "/data/transport/easy/transport_easy_2.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_39",
+        "title": "Easy 3",
+        "image": "/data/transport/easy/transport_easy_3.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_40",
+        "title": "Easy 4",
+        "image": "/data/transport/easy/transport_easy_4.svg",
+        "difficulty": "easy"
+      },
+      {
+        "id": "img_41",
+        "title": "Medium 1",
+        "image": "/data/transport/medium/transport_medium_1.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_42",
+        "title": "Medium 2",
+        "image": "/data/transport/medium/transport_medium_2.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_43",
+        "title": "Medium 3",
+        "image": "/data/transport/medium/transport_medium_3.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_44",
+        "title": "Medium 4",
+        "image": "/data/transport/medium/transport_medium_4.svg",
+        "difficulty": "medium"
+      },
+      {
+        "id": "img_45",
+        "title": "Hard 1",
+        "image": "/data/transport/hard/transport_hard_1.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_46",
+        "title": "Hard 2",
+        "image": "/data/transport/hard/transport_hard_2.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_47",
+        "title": "Hard 3",
+        "image": "/data/transport/hard/transport_hard_3.svg",
+        "difficulty": "hard"
+      },
+      {
+        "id": "img_48",
+        "title": "Hard 4",
+        "image": "/data/transport/hard/transport_hard_4.svg",
+        "difficulty": "hard"
+      }
+    ]
+  }
+}

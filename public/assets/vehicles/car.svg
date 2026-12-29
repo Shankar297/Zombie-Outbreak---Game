@@ -1,0 +1,11 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple Car -->
+  <path id="top" d="M25,45 L35,25 L65,25 L75,45 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <path id="body" d="M10,45 L90,45 L90,70 L10,70 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <circle id="wheel1" cx="30" cy="70" r="12" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <circle id="wheel2" cx="70" cy="70" r="12" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <circle id="wheel1-hub" cx="30" cy="70" r="4" fill="#000000"/>
+  <circle id="wheel2-hub" cx="70" cy="70" r="4" fill="#000000"/>
+  <path id="window1" d="M30,45 L37,28 L48,28 L48,45 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <path id="window2" d="M52,45 L52,28 L63,28 L70,45 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+</svg>

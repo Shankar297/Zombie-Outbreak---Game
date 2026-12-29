@@ -1,0 +1,502 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path id="path_0" d="M 47.75, 50.00 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_1" d="M 52.70 50.00 L 52.25 50.45 L 51.80 50.00 L 52.25 49.55 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_2" d="M 52.02, 50.00 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_3" d="M 52.34 51.35 L 51.72 51.51 L 51.56 50.90 L 52.17 50.74 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_4" d="M 51.72, 51.13 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_5" d="M 51.35 52.34 L 50.74 52.17 L 50.90 51.56 L 51.51 51.72 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_6" d="M 50.90, 51.95 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_7" d="M 50.00 52.70 L 49.55 52.25 L 50.00 51.80 L 50.45 52.25 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_8" d="M 49.77, 52.25 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_9" d="M 48.65 52.34 L 48.49 51.72 L 49.10 51.56 L 49.26 52.17 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_10" d="M 48.65, 51.95 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_11" d="M 47.66 51.35 L 47.83 50.74 L 48.44 50.90 L 48.28 51.51 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_12" d="M 47.83, 51.13 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_13" d="M 47.30 50.00 L 47.75 49.55 L 48.20 50.00 L 47.75 50.45 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_14" d="M 47.52, 50.00 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_15" d="M 47.66 48.65 L 48.28 48.49 L 48.44 49.10 L 47.83 49.26 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_16" d="M 47.83, 48.88 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_17" d="M 48.65 47.66 L 49.26 47.83 L 49.10 48.44 L 48.49 48.28 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_18" d="M 48.65, 48.05 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_19" d="M 50.00 47.30 L 50.45 47.75 L 50.00 48.20 L 49.55 47.75 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_20" d="M 49.77, 47.75 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_21" d="M 51.35 47.66 L 51.51 48.28 L 50.90 48.44 L 50.74 47.83 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_22" d="M 50.90, 48.05 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_23" d="M 52.34 48.65 L 52.17 49.26 L 51.56 49.10 L 51.72 48.49 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_24" d="M 51.72, 48.88 a 0.23,0.23 0 1,0 0.45,0 a 0.23,0.23 0 1,0 -0.45,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_25" d="M 45.50, 50.00 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_26" d="M 55.40 50.00 L 54.78 50.86 L 53.77 50.53 L 53.77 49.47 L 54.78 49.14 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_27" d="M 54.05, 50.00 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_28" d="M 54.68 52.70 L 53.71 53.13 L 53.00 52.34 L 53.53 51.43 L 54.57 51.65 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_29" d="M 53.45, 52.25 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_30" d="M 52.70 54.68 L 51.65 54.57 L 51.43 53.53 L 52.34 53.00 L 53.13 53.71 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_31" d="M 51.80, 53.90 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_32" d="M 50.00 55.40 L 49.14 54.78 L 49.47 53.77 L 50.53 53.77 L 50.86 54.78 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_33" d="M 49.55, 54.50 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_34" d="M 47.30 54.68 L 46.87 53.71 L 47.66 53.00 L 48.57 53.53 L 48.35 54.57 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_35" d="M 47.30, 53.90 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_36" d="M 45.32 52.70 L 45.43 51.65 L 46.47 51.43 L 47.00 52.34 L 46.29 53.13 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_37" d="M 45.65, 52.25 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_38" d="M 44.60 50.00 L 45.22 49.14 L 46.23 49.47 L 46.23 50.53 L 45.22 50.86 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_39" d="M 45.05, 50.00 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_40" d="M 45.32 47.30 L 46.29 46.87 L 47.00 47.66 L 46.47 48.57 L 45.43 48.35 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_41" d="M 45.65, 47.75 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_42" d="M 47.30 45.32 L 48.35 45.43 L 48.57 46.47 L 47.66 47.00 L 46.87 46.29 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_43" d="M 47.30, 46.10 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_44" d="M 50.00 44.60 L 50.86 45.22 L 50.53 46.23 L 49.47 46.23 L 49.14 45.22 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_45" d="M 49.55, 45.50 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_46" d="M 52.70 45.32 L 53.13 46.29 L 52.34 47.00 L 51.43 46.47 L 51.65 45.43 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_47" d="M 51.80, 46.10 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_48" d="M 54.68 47.30 L 54.57 48.35 L 53.53 48.57 L 53.00 47.66 L 53.71 46.87 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_49" d="M 53.45, 47.75 a 0.45,0.45 0 1,0 0.90,0 a 0.45,0.45 0 1,0 -0.90,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_50" d="M 43.25, 50.00 a 6.75,6.75 0 1,0 13.50,0 a 6.75,6.75 0 1,0 -13.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_51" d="M 58.10 50.00 L 56.08 51.17 L 56.08 48.83 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_52" d="M 56.08, 50.00 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_53" d="M 57.01 54.05 L 54.68 54.05 L 55.85 52.02 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_54" d="M 55.17, 53.38 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_55" d="M 54.05 57.01 L 52.02 55.85 L 54.05 54.68 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_56" d="M 52.70, 55.85 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_57" d="M 50.00 58.10 L 48.83 56.08 L 51.17 56.08 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_58" d="M 49.33, 56.75 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_59" d="M 45.95 57.01 L 45.95 54.68 L 47.98 55.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_60" d="M 45.95, 55.85 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_61" d="M 42.99 54.05 L 44.15 52.02 L 45.32 54.05 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_62" d="M 43.48, 53.38 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_63" d="M 41.90 50.00 L 43.92 48.83 L 43.93 51.17 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_64" d="M 42.58, 50.00 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_65" d="M 42.99 45.95 L 45.32 45.95 L 44.15 47.98 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_66" d="M 43.48, 46.63 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_67" d="M 45.95 42.99 L 47.98 44.15 L 45.95 45.32 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_68" d="M 45.95, 44.15 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_69" d="M 50.00 41.90 L 51.17 43.92 L 48.83 43.92 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_70" d="M 49.33, 43.25 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_71" d="M 54.05 42.99 L 54.05 45.32 L 52.02 44.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_72" d="M 52.70, 44.15 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_73" d="M 57.01 45.95 L 55.85 47.98 L 54.68 45.95 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_74" d="M 55.17, 46.63 a 0.68,0.68 0 1,0 1.35,0 a 0.68,0.68 0 1,0 -1.35,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_75" d="M 41.00, 50.00 a 9.00,9.00 0 1,0 18.00,0 a 9.00,9.00 0 1,0 -18.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_76" d="M 60.80 50.00 L 59.00 51.80 L 57.20 50.00 L 59.00 48.20 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_77" d="M 58.10, 50.00 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_78" d="M 59.35 55.40 L 56.89 56.06 L 56.24 53.60 L 58.69 52.94 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_79" d="M 56.89, 54.50 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_80" d="M 55.40 59.35 L 52.94 58.69 L 53.60 56.24 L 56.06 56.89 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_81" d="M 53.60, 57.79 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_82" d="M 50.00 60.80 L 48.20 59.00 L 50.00 57.20 L 51.80 59.00 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_83" d="M 49.10, 59.00 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_84" d="M 44.60 59.35 L 43.94 56.89 L 46.40 56.24 L 47.06 58.69 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_85" d="M 44.60, 57.79 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_86" d="M 40.65 55.40 L 41.31 52.94 L 43.76 53.60 L 43.11 56.06 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_87" d="M 41.31, 54.50 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_88" d="M 39.20 50.00 L 41.00 48.20 L 42.80 50.00 L 41.00 51.80 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_89" d="M 40.10, 50.00 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_90" d="M 40.65 44.60 L 43.11 43.94 L 43.76 46.40 L 41.31 47.06 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_91" d="M 41.31, 45.50 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_92" d="M 44.60 40.65 L 47.06 41.31 L 46.40 43.76 L 43.94 43.11 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_93" d="M 44.60, 42.21 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_94" d="M 50.00 39.20 L 51.80 41.00 L 50.00 42.80 L 48.20 41.00 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_95" d="M 49.10, 41.00 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_96" d="M 55.40 40.65 L 56.06 43.11 L 53.60 43.76 L 52.94 41.31 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_97" d="M 53.60, 42.21 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_98" d="M 59.35 44.60 L 58.69 47.06 L 56.24 46.40 L 56.89 43.94 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_99" d="M 56.89, 45.50 a 0.90,0.90 0 1,0 1.80,0 a 0.90,0.90 0 1,0 -1.80,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_100" d="M 38.75, 50.00 a 11.25,11.25 0 1,0 22.50,0 a 11.25,11.25 0 1,0 -22.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_101" d="M 63.50 50.00 L 61.95 52.14 L 59.43 51.32 L 59.43 48.68 L 61.95 47.86 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_102" d="M 60.13, 50.00 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_103" d="M 61.69 56.75 L 59.27 57.83 L 57.51 55.86 L 58.83 53.57 L 61.41 54.12 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_104" d="M 58.62, 55.63 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_105" d="M 56.75 61.69 L 54.12 61.41 L 53.57 58.83 L 55.86 57.51 L 57.83 59.27 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_106" d="M 54.50, 59.74 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_107" d="M 50.00 63.50 L 47.86 61.95 L 48.68 59.43 L 51.32 59.43 L 52.14 61.95 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_108" d="M 48.88, 61.25 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_109" d="M 43.25 61.69 L 42.17 59.27 L 44.14 57.51 L 46.43 58.83 L 45.88 61.41 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_110" d="M 43.25, 59.74 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_111" d="M 38.31 56.75 L 38.59 54.12 L 41.17 53.57 L 42.49 55.86 L 40.73 57.83 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_112" d="M 39.13, 55.63 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_113" d="M 36.50 50.00 L 38.05 47.86 L 40.57 48.68 L 40.57 51.32 L 38.05 52.14 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_114" d="M 37.63, 50.00 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_115" d="M 38.31 43.25 L 40.73 42.17 L 42.49 44.14 L 41.17 46.43 L 38.59 45.88 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_116" d="M 39.13, 44.38 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_117" d="M 43.25 38.31 L 45.88 38.59 L 46.43 41.17 L 44.14 42.49 L 42.17 40.73 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_118" d="M 43.25, 40.26 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_119" d="M 50.00 36.50 L 52.14 38.05 L 51.32 40.57 L 48.68 40.57 L 47.86 38.05 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_120" d="M 48.88, 38.75 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_121" d="M 56.75 38.31 L 57.83 40.73 L 55.86 42.49 L 53.57 41.17 L 54.12 38.59 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_122" d="M 54.50, 40.26 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_123" d="M 61.69 43.25 L 61.41 45.88 L 58.83 46.43 L 57.51 44.14 L 59.27 42.17 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_124" d="M 58.62, 44.37 a 1.13,1.13 0 1,0 2.25,0 a 1.13,1.13 0 1,0 -2.25,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_125" d="M 36.50, 50.00 a 13.50,13.50 0 1,0 27.00,0 a 13.50,13.50 0 1,0 -27.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_126" d="M 66.20 50.00 L 62.15 52.34 L 62.15 47.66 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_127" d="M 62.15, 50.00 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_128" d="M 64.03 58.10 L 59.35 58.10 L 61.69 54.05 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_129" d="M 60.34, 56.75 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_130" d="M 58.10 64.03 L 54.05 61.69 L 58.10 59.35 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_131" d="M 55.40, 61.69 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_132" d="M 50.00 66.20 L 47.66 62.15 L 52.34 62.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_133" d="M 48.65, 63.50 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_134" d="M 41.90 64.03 L 41.90 59.35 L 45.95 61.69 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_135" d="M 41.90, 61.69 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_136" d="M 35.97 58.10 L 38.31 54.05 L 40.65 58.10 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_137" d="M 36.96, 56.75 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_138" d="M 33.80 50.00 L 37.85 47.66 L 37.85 52.34 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_139" d="M 35.15, 50.00 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_140" d="M 35.97 41.90 L 40.65 41.90 L 38.31 45.95 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_141" d="M 36.96, 43.25 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_142" d="M 41.90 35.97 L 45.95 38.31 L 41.90 40.65 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_143" d="M 41.90, 38.31 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_144" d="M 50.00 33.80 L 52.34 37.85 L 47.66 37.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_145" d="M 48.65, 36.50 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_146" d="M 58.10 35.97 L 58.10 40.65 L 54.05 38.31 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_147" d="M 55.40, 38.31 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_148" d="M 64.03 41.90 L 61.69 45.95 L 59.35 41.90 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_149" d="M 60.34, 43.25 a 1.35,1.35 0 1,0 2.70,0 a 1.35,1.35 0 1,0 -2.70,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_150" d="M 34.25, 50.00 a 15.75,15.75 0 1,0 31.50,0 a 15.75,15.75 0 1,0 -31.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_151" d="M 68.90 50.00 L 65.75 53.15 L 62.60 50.00 L 65.75 46.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_152" d="M 64.17, 50.00 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_153" d="M 66.37 59.45 L 62.06 60.60 L 60.91 56.30 L 65.21 55.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_154" d="M 62.06, 57.88 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_155" d="M 59.45 66.37 L 55.15 65.21 L 56.30 60.91 L 60.60 62.06 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_156" d="M 56.30, 63.64 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_157" d="M 50.00 68.90 L 46.85 65.75 L 50.00 62.60 L 53.15 65.75 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_158" d="M 48.42, 65.75 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_159" d="M 40.55 66.37 L 39.40 62.06 L 43.70 60.91 L 44.85 65.21 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_160" d="M 40.55, 63.64 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_161" d="M 33.63 59.45 L 34.79 55.15 L 39.09 56.30 L 37.94 60.60 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_162" d="M 34.79, 57.88 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_163" d="M 31.10 50.00 L 34.25 46.85 L 37.40 50.00 L 34.25 53.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_164" d="M 32.67, 50.00 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_165" d="M 33.63 40.55 L 37.94 39.40 L 39.09 43.70 L 34.79 44.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_166" d="M 34.79, 42.13 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_167" d="M 40.55 33.63 L 44.85 34.79 L 43.70 39.09 L 39.40 37.94 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_168" d="M 40.55, 36.36 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_169" d="M 50.00 31.10 L 53.15 34.25 L 50.00 37.40 L 46.85 34.25 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_170" d="M 48.42, 34.25 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_171" d="M 59.45 33.63 L 60.60 37.94 L 56.30 39.09 L 55.15 34.79 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_172" d="M 56.30, 36.36 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_173" d="M 66.37 40.55 L 65.21 44.85 L 60.91 43.70 L 62.06 39.40 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_174" d="M 62.06, 42.12 a 1.57,1.57 0 1,0 3.15,0 a 1.57,1.57 0 1,0 -3.15,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_175" d="M 32.00, 50.00 a 18.00,18.00 0 1,0 36.00,0 a 18.00,18.00 0 1,0 -36.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_176" d="M 71.60 50.00 L 69.11 53.42 L 65.09 52.12 L 65.09 47.88 L 69.11 46.58 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_177" d="M 66.20, 50.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_178" d="M 68.71 60.80 L 64.84 62.52 L 62.01 59.38 L 64.12 55.71 L 68.26 56.59 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_179" d="M 63.79, 59.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_180" d="M 60.80 68.71 L 56.59 68.26 L 55.71 64.12 L 59.38 62.01 L 62.52 64.84 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_181" d="M 57.20, 65.59 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_182" d="M 50.00 71.60 L 46.58 69.11 L 47.88 65.09 L 52.12 65.09 L 53.42 69.11 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_183" d="M 48.20, 68.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_184" d="M 39.20 68.71 L 37.48 64.84 L 40.62 62.01 L 44.29 64.12 L 43.41 68.26 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_185" d="M 39.20, 65.59 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_186" d="M 31.29 60.80 L 31.74 56.59 L 35.88 55.71 L 37.99 59.38 L 35.16 62.52 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_187" d="M 32.61, 59.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_188" d="M 28.40 50.00 L 30.89 46.58 L 34.91 47.88 L 34.91 52.12 L 30.89 53.42 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_189" d="M 30.20, 50.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_190" d="M 31.29 39.20 L 35.16 37.48 L 37.99 40.62 L 35.88 44.29 L 31.74 43.41 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_191" d="M 32.61, 41.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_192" d="M 39.20 31.29 L 43.41 31.74 L 44.29 35.88 L 40.62 37.99 L 37.48 35.16 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_193" d="M 39.20, 34.41 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_194" d="M 50.00 28.40 L 53.42 30.89 L 52.12 34.91 L 47.88 34.91 L 46.58 30.89 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_195" d="M 48.20, 32.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_196" d="M 60.80 31.29 L 62.52 35.16 L 59.38 37.99 L 55.71 35.88 L 56.59 31.74 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_197" d="M 57.20, 34.41 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_198" d="M 68.71 39.20 L 68.26 43.41 L 64.12 44.29 L 62.01 40.62 L 64.84 37.48 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_199" d="M 63.79, 41.00 a 1.80,1.80 0 1,0 3.60,0 a 1.80,1.80 0 1,0 -3.60,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_200" d="M 29.75, 50.00 a 20.25,20.25 0 1,0 40.50,0 a 20.25,20.25 0 1,0 -40.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_201" d="M 74.30 50.00 L 68.22 53.51 L 68.22 46.49 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_202" d="M 68.22, 50.00 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_203" d="M 71.04 62.15 L 64.03 62.15 L 67.54 56.08 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_204" d="M 65.51, 60.13 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_205" d="M 62.15 71.04 L 56.08 67.54 L 62.15 64.03 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_206" d="M 58.10, 67.54 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_207" d="M 50.00 74.30 L 46.49 68.22 L 53.51 68.22 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_208" d="M 47.98, 70.25 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_209" d="M 37.85 71.04 L 37.85 64.03 L 43.93 67.54 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_210" d="M 37.85, 67.54 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_211" d="M 28.96 62.15 L 32.46 56.08 L 35.97 62.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_212" d="M 30.44, 60.13 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_213" d="M 25.70 50.00 L 31.77 46.49 L 31.78 53.51 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_214" d="M 27.73, 50.00 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_215" d="M 28.96 37.85 L 35.97 37.85 L 32.46 43.93 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_216" d="M 30.44, 39.88 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_217" d="M 37.85 28.96 L 43.92 32.46 L 37.85 35.97 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_218" d="M 37.85, 32.46 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_219" d="M 50.00 25.70 L 53.51 31.77 L 46.49 31.77 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_220" d="M 47.97, 29.75 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_221" d="M 62.15 28.96 L 62.15 35.97 L 56.08 32.46 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_222" d="M 58.10, 32.46 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_223" d="M 71.04 37.85 L 67.54 43.92 L 64.03 37.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_224" d="M 65.51, 39.87 a 2.02,2.02 0 1,0 4.05,0 a 2.02,2.02 0 1,0 -4.05,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_225" d="M 27.50, 50.00 a 22.50,22.50 0 1,0 45.00,0 a 22.50,22.50 0 1,0 -45.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_226" d="M 77.00 50.00 L 72.50 54.50 L 68.00 50.00 L 72.50 45.50 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_227" d="M 70.25, 50.00 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_228" d="M 73.38 63.50 L 67.24 65.15 L 65.59 59.00 L 71.74 57.35 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_229" d="M 67.24, 61.25 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_230" d="M 63.50 73.38 L 57.35 71.74 L 59.00 65.59 L 65.15 67.24 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_231" d="M 59.00, 69.49 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_232" d="M 50.00 77.00 L 45.50 72.50 L 50.00 68.00 L 54.50 72.50 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_233" d="M 47.75, 72.50 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_234" d="M 36.50 73.38 L 34.85 67.24 L 41.00 65.59 L 42.65 71.74 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_235" d="M 36.50, 69.49 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_236" d="M 26.62 63.50 L 28.26 57.35 L 34.41 59.00 L 32.76 65.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_237" d="M 28.26, 61.25 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_238" d="M 23.00 50.00 L 27.50 45.50 L 32.00 50.00 L 27.50 54.50 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_239" d="M 25.25, 50.00 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_240" d="M 26.62 36.50 L 32.76 34.85 L 34.41 41.00 L 28.26 42.65 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_241" d="M 28.26, 38.75 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_242" d="M 36.50 26.62 L 42.65 28.26 L 41.00 34.41 L 34.85 32.76 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_243" d="M 36.50, 30.51 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_244" d="M 50.00 23.00 L 54.50 27.50 L 50.00 32.00 L 45.50 27.50 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_245" d="M 47.75, 27.50 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_246" d="M 63.50 26.62 L 65.15 32.76 L 59.00 34.41 L 57.35 28.26 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_247" d="M 59.00, 30.51 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_248" d="M 73.38 36.50 L 71.74 42.65 L 65.59 41.00 L 67.24 34.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_249" d="M 67.24, 38.75 a 2.25,2.25 0 1,0 4.50,0 a 2.25,2.25 0 1,0 -4.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_250" d="M 25.25, 50.00 a 24.75,24.75 0 1,0 49.50,0 a 24.75,24.75 0 1,0 -49.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_251" d="M 79.70 50.00 L 76.28 54.71 L 70.75 52.91 L 70.75 47.09 L 76.28 45.29 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_252" d="M 72.28, 50.00 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_253" d="M 75.72 64.85 L 70.40 67.22 L 66.51 62.89 L 69.42 57.85 L 75.11 59.06 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_254" d="M 68.96, 62.38 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_255" d="M 64.85 75.72 L 59.06 75.11 L 57.85 69.42 L 62.89 66.51 L 67.22 70.40 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_256" d="M 59.90, 71.43 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_257" d="M 50.00 79.70 L 45.29 76.28 L 47.09 70.75 L 52.91 70.75 L 54.71 76.28 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_258" d="M 47.52, 74.75 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_259" d="M 35.15 75.72 L 32.78 70.40 L 37.11 66.51 L 42.15 69.42 L 40.94 75.11 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_260" d="M 35.15, 71.43 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_261" d="M 24.28 64.85 L 24.89 59.06 L 30.58 57.85 L 33.49 62.89 L 29.60 67.22 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_262" d="M 26.09, 62.38 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_263" d="M 20.30 50.00 L 23.72 45.29 L 29.25 47.09 L 29.25 52.91 L 23.72 54.71 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_264" d="M 22.77, 50.00 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_265" d="M 24.28 35.15 L 29.60 32.78 L 33.49 37.11 L 30.58 42.15 L 24.89 40.94 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_266" d="M 26.09, 37.63 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_267" d="M 35.15 24.28 L 40.94 24.89 L 42.15 30.58 L 37.11 33.49 L 32.78 29.60 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_268" d="M 35.15, 28.57 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_269" d="M 50.00 20.30 L 54.71 23.72 L 52.91 29.25 L 47.09 29.25 L 45.29 23.72 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_270" d="M 47.52, 25.25 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_271" d="M 64.85 24.28 L 67.22 29.60 L 62.89 33.49 L 57.85 30.58 L 59.06 24.89 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_272" d="M 59.90, 28.57 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_273" d="M 75.72 35.15 L 75.11 40.94 L 69.42 42.15 L 66.51 37.11 L 70.40 32.78 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_274" d="M 68.96, 37.62 a 2.48,2.48 0 1,0 4.95,0 a 2.48,2.48 0 1,0 -4.95,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_275" d="M 23.00, 50.00 a 27.00,27.00 0 1,0 54.00,0 a 27.00,27.00 0 1,0 -54.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_276" d="M 82.40 50.00 L 74.30 54.68 L 74.30 45.32 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_277" d="M 74.30, 50.00 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_278" d="M 78.06 66.20 L 68.71 66.20 L 73.38 58.10 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_279" d="M 70.68, 63.50 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_280" d="M 66.20 78.06 L 58.10 73.38 L 66.20 68.71 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_281" d="M 60.80, 73.38 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_282" d="M 50.00 82.40 L 45.32 74.30 L 54.68 74.30 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_283" d="M 47.30, 77.00 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_284" d="M 33.80 78.06 L 33.80 68.71 L 41.90 73.38 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_285" d="M 33.80, 73.38 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_286" d="M 21.94 66.20 L 26.62 58.10 L 31.29 66.20 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_287" d="M 23.92, 63.50 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_288" d="M 17.60 50.00 L 25.70 45.32 L 25.70 54.68 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_289" d="M 20.30, 50.00 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_290" d="M 21.94 33.80 L 31.29 33.80 L 26.62 41.90 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_291" d="M 23.92, 36.50 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_292" d="M 33.80 21.94 L 41.90 26.62 L 33.80 31.29 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_293" d="M 33.80, 26.62 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_294" d="M 50.00 17.60 L 54.68 25.70 L 45.32 25.70 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_295" d="M 47.30, 23.00 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_296" d="M 66.20 21.94 L 66.20 31.29 L 58.10 26.62 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_297" d="M 60.80, 26.62 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_298" d="M 78.06 33.80 L 73.38 41.90 L 68.71 33.80 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_299" d="M 70.68, 36.50 a 2.70,2.70 0 1,0 5.40,0 a 2.70,2.70 0 1,0 -5.40,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_300" d="M 20.75, 50.00 a 29.25,29.25 0 1,0 58.50,0 a 29.25,29.25 0 1,0 -58.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_301" d="M 85.10 50.00 L 79.25 55.85 L 73.40 50.00 L 79.25 44.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_302" d="M 76.33, 50.00 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_303" d="M 80.40 67.55 L 72.41 69.69 L 70.26 61.70 L 78.26 59.56 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_304" d="M 72.41, 64.63 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_305" d="M 67.55 80.40 L 59.56 78.26 L 61.70 70.26 L 69.69 72.41 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_306" d="M 61.70, 75.33 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_307" d="M 50.00 85.10 L 44.15 79.25 L 50.00 73.40 L 55.85 79.25 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_308" d="M 47.08, 79.25 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_309" d="M 32.45 80.40 L 30.31 72.41 L 38.30 70.26 L 40.44 78.26 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_310" d="M 32.45, 75.33 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_311" d="M 19.60 67.55 L 21.74 59.56 L 29.74 61.70 L 27.59 69.69 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_312" d="M 21.74, 64.63 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_313" d="M 14.90 50.00 L 20.75 44.15 L 26.60 50.00 L 20.75 55.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_314" d="M 17.82, 50.00 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_315" d="M 19.60 32.45 L 27.59 30.31 L 29.74 38.30 L 21.74 40.44 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_316" d="M 21.74, 35.38 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_317" d="M 32.45 19.60 L 40.44 21.74 L 38.30 29.74 L 30.31 27.59 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_318" d="M 32.45, 24.67 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_319" d="M 50.00 14.90 L 55.85 20.75 L 50.00 26.60 L 44.15 20.75 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_320" d="M 47.07, 20.75 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_321" d="M 67.55 19.60 L 69.69 27.59 L 61.70 29.74 L 59.56 21.74 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_322" d="M 61.70, 24.67 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_323" d="M 80.40 32.45 L 78.26 40.44 L 70.26 38.30 L 72.41 30.31 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_324" d="M 72.41, 35.37 a 2.93,2.93 0 1,0 5.85,0 a 2.93,2.93 0 1,0 -5.85,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_325" d="M 18.50, 50.00 a 31.50,31.50 0 1,0 63.00,0 a 31.50,31.50 0 1,0 -63.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_326" d="M 87.80 50.00 L 83.45 55.99 L 76.40 53.70 L 76.40 46.30 L 83.45 44.01 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_327" d="M 78.35, 50.00 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_328" d="M 82.74 68.90 L 75.97 71.91 L 71.01 66.41 L 74.72 59.99 L 81.96 61.53 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_329" d="M 74.13, 65.75 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_330" d="M 68.90 82.74 L 61.53 81.96 L 59.99 74.72 L 66.41 71.01 L 71.91 75.97 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_331" d="M 62.60, 77.28 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_332" d="M 50.00 87.80 L 44.01 83.45 L 46.30 76.40 L 53.70 76.40 L 55.99 83.45 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_333" d="M 46.85, 81.50 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_334" d="M 31.10 82.74 L 28.09 75.97 L 33.59 71.01 L 40.01 74.72 L 38.47 81.96 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_335" d="M 31.10, 77.28 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_336" d="M 17.26 68.90 L 18.04 61.53 L 25.28 59.99 L 28.99 66.41 L 24.03 71.91 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_337" d="M 19.57, 65.75 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_338" d="M 12.20 50.00 L 16.55 44.01 L 23.60 46.30 L 23.60 53.70 L 16.55 55.99 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_339" d="M 15.35, 50.00 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_340" d="M 17.26 31.10 L 24.03 28.09 L 28.99 33.59 L 25.28 40.01 L 18.04 38.47 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_341" d="M 19.57, 34.25 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_342" d="M 31.10 17.26 L 38.47 18.04 L 40.01 25.28 L 33.59 28.99 L 28.09 24.03 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_343" d="M 31.10, 22.72 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_344" d="M 50.00 12.20 L 55.99 16.55 L 53.70 23.60 L 46.30 23.60 L 44.01 16.55 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_345" d="M 46.85, 18.50 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_346" d="M 68.90 17.26 L 71.91 24.03 L 66.41 28.99 L 59.99 25.28 L 61.53 18.04 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_347" d="M 62.60, 22.72 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_348" d="M 82.74 31.10 L 81.96 38.47 L 74.72 40.01 L 71.01 33.59 L 75.97 28.09 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_349" d="M 74.13, 34.25 a 3.15,3.15 0 1,0 6.30,0 a 3.15,3.15 0 1,0 -6.30,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_350" d="M 16.25, 50.00 a 33.75,33.75 0 1,0 67.50,0 a 33.75,33.75 0 1,0 -67.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_351" d="M 90.50 50.00 L 80.38 55.85 L 80.38 44.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_352" d="M 80.38, 50.00 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_353" d="M 85.07 70.25 L 73.38 70.25 L 79.23 60.13 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_354" d="M 75.85, 66.88 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_355" d="M 70.25 85.07 L 60.13 79.23 L 70.25 73.38 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_356" d="M 63.50, 79.23 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_357" d="M 50.00 90.50 L 44.15 80.38 L 55.85 80.38 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_358" d="M 46.63, 83.75 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_359" d="M 29.75 85.07 L 29.75 73.38 L 39.88 79.23 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_360" d="M 29.75, 79.23 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_361" d="M 14.93 70.25 L 20.77 60.13 L 26.62 70.25 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_362" d="M 17.40, 66.88 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_363" d="M 9.50 50.00 L 19.62 44.15 L 19.63 55.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_364" d="M 12.88, 50.00 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_365" d="M 14.93 29.75 L 26.62 29.75 L 20.77 39.88 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_366" d="M 17.40, 33.13 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_367" d="M 29.75 14.93 L 39.87 20.77 L 29.75 26.62 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_368" d="M 29.75, 20.77 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_369" d="M 50.00 9.50 L 55.85 19.62 L 44.15 19.63 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_370" d="M 46.62, 16.25 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_371" d="M 70.25 14.93 L 70.25 26.62 L 60.13 20.77 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_372" d="M 63.50, 20.77 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_373" d="M 85.07 29.75 L 79.23 39.87 L 73.38 29.75 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_374" d="M 75.85, 33.12 a 3.38,3.38 0 1,0 6.75,0 a 3.38,3.38 0 1,0 -6.75,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_375" d="M 14.00, 50.00 a 36.00,36.00 0 1,0 72.00,0 a 36.00,36.00 0 1,0 -72.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_376" d="M 93.20 50.00 L 86.00 57.20 L 78.80 50.00 L 86.00 42.80 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_377" d="M 82.40, 50.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_378" d="M 87.41 71.60 L 77.58 74.24 L 74.94 64.40 L 84.78 61.76 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_379" d="M 77.58, 68.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_380" d="M 71.60 87.41 L 61.76 84.78 L 64.40 74.94 L 74.24 77.58 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_381" d="M 64.40, 81.18 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_382" d="M 50.00 93.20 L 42.80 86.00 L 50.00 78.80 L 57.20 86.00 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_383" d="M 46.40, 86.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_384" d="M 28.40 87.41 L 25.76 77.58 L 35.60 74.94 L 38.24 84.78 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_385" d="M 28.40, 81.18 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_386" d="M 12.59 71.60 L 15.22 61.76 L 25.06 64.40 L 22.42 74.24 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_387" d="M 15.22, 68.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_388" d="M 6.80 50.00 L 14.00 42.80 L 21.20 50.00 L 14.00 57.20 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_389" d="M 10.40, 50.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_390" d="M 12.59 28.40 L 22.42 25.76 L 25.06 35.60 L 15.22 38.24 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_391" d="M 15.22, 32.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_392" d="M 28.40 12.59 L 38.24 15.22 L 35.60 25.06 L 25.76 22.42 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_393" d="M 28.40, 18.82 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_394" d="M 50.00 6.80 L 57.20 14.00 L 50.00 21.20 L 42.80 14.00 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_395" d="M 46.40, 14.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_396" d="M 71.60 12.59 L 74.24 22.42 L 64.40 25.06 L 61.76 15.22 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_397" d="M 64.40, 18.82 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_398" d="M 87.41 28.40 L 84.78 38.24 L 74.94 35.60 L 77.58 25.76 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_399" d="M 77.58, 32.00 a 3.60,3.60 0 1,0 7.20,0 a 3.60,3.60 0 1,0 -7.20,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_400" d="M 11.75, 50.00 a 38.25,38.25 0 1,0 76.50,0 a 38.25,38.25 0 1,0 -76.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_401" d="M 95.90 50.00 L 90.61 57.28 L 82.06 54.50 L 82.06 45.50 L 90.61 42.72 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_402" d="M 84.42, 50.00 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_403" d="M 89.75 72.95 L 81.53 76.61 L 75.52 69.92 L 80.01 62.14 L 88.81 64.01 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_404" d="M 79.30, 69.13 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_405" d="M 72.95 89.75 L 64.01 88.81 L 62.14 80.01 L 69.92 75.52 L 76.61 81.53 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_406" d="M 65.30, 83.13 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_407" d="M 50.00 95.90 L 42.72 90.61 L 45.50 82.06 L 54.50 82.06 L 57.28 90.61 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_408" d="M 46.17, 88.25 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_409" d="M 27.05 89.75 L 23.39 81.53 L 30.08 75.52 L 37.86 80.01 L 35.99 88.81 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_410" d="M 27.05, 83.13 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_411" d="M 10.25 72.95 L 11.19 64.01 L 19.99 62.14 L 24.48 69.92 L 18.47 76.61 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_412" d="M 13.05, 69.13 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_413" d="M 4.10 50.00 L 9.39 42.72 L 17.94 45.50 L 17.94 54.50 L 9.39 57.28 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_414" d="M 7.92, 50.00 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_415" d="M 10.25 27.05 L 18.47 23.39 L 24.48 30.08 L 19.99 37.86 L 11.19 35.99 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_416" d="M 13.05, 30.88 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_417" d="M 27.05 10.25 L 35.99 11.19 L 37.86 19.99 L 30.08 24.48 L 23.39 18.47 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_418" d="M 27.05, 16.87 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_419" d="M 50.00 4.10 L 57.28 9.39 L 54.50 17.94 L 45.50 17.94 L 42.72 9.39 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_420" d="M 46.17, 11.75 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_421" d="M 72.95 10.25 L 76.61 18.47 L 69.92 24.48 L 62.14 19.99 L 64.01 11.19 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_422" d="M 65.30, 16.87 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_423" d="M 89.75 27.05 L 88.81 35.99 L 80.01 37.86 L 75.52 30.08 L 81.53 23.39 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_424" d="M 79.30, 30.87 a 3.83,3.83 0 1,0 7.65,0 a 3.83,3.83 0 1,0 -7.65,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_425" d="M 9.50, 50.00 a 40.50,40.50 0 1,0 81.00,0 a 40.50,40.50 0 1,0 -81.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_426" d="M 98.60 50.00 L 86.45 57.01 L 86.45 42.99 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_427" d="M 86.45, 50.00 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_428" d="M 92.09 74.30 L 78.06 74.30 L 85.07 62.15 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_429" d="M 81.02, 70.25 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_430" d="M 74.30 92.09 L 62.15 85.07 L 74.30 78.06 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_431" d="M 66.20, 85.07 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_432" d="M 50.00 98.60 L 42.99 86.45 L 57.01 86.45 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_433" d="M 45.95, 90.50 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_434" d="M 25.70 92.09 L 25.70 78.06 L 37.85 85.07 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_435" d="M 25.70, 85.07 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_436" d="M 7.91 74.30 L 14.93 62.15 L 21.94 74.30 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_437" d="M 10.88, 70.25 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_438" d="M 1.40 50.00 L 13.55 42.99 L 13.55 57.01 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_439" d="M 5.45, 50.00 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_440" d="M 7.91 25.70 L 21.94 25.70 L 14.93 37.85 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_441" d="M 10.88, 29.75 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_442" d="M 25.70 7.91 L 37.85 14.93 L 25.70 21.94 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_443" d="M 25.70, 14.93 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_444" d="M 50.00 1.40 L 57.01 13.55 L 42.99 13.55 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_445" d="M 45.95, 9.50 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_446" d="M 74.30 7.91 L 74.30 21.94 L 62.15 14.93 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_447" d="M 66.20, 14.93 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_448" d="M 92.09 25.70 L 85.07 37.85 L 78.06 25.70 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_449" d="M 81.02, 29.75 a 4.05,4.05 0 1,0 8.10,0 a 4.05,4.05 0 1,0 -8.10,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_450" d="M 7.25, 50.00 a 42.75,42.75 0 1,0 85.50,0 a 42.75,42.75 0 1,0 -85.50,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_451" d="M 101.30 50.00 L 92.75 58.55 L 84.20 50.00 L 92.75 41.45 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_452" d="M 88.47, 50.00 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_453" d="M 94.43 75.65 L 82.75 78.78 L 79.62 67.10 L 91.30 63.97 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_454" d="M 82.75, 71.38 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_455" d="M 75.65 94.43 L 63.97 91.30 L 67.10 79.62 L 78.78 82.75 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_456" d="M 67.10, 87.02 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_457" d="M 50.00 101.30 L 41.45 92.75 L 50.00 84.20 L 58.55 92.75 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_458" d="M 45.73, 92.75 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_459" d="M 24.35 94.43 L 21.22 82.75 L 32.90 79.62 L 36.03 91.30 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_460" d="M 24.35, 87.02 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_461" d="M 5.57 75.65 L 8.70 63.97 L 20.38 67.10 L 17.25 78.78 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_462" d="M 8.70, 71.38 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_463" d="M -1.30 50.00 L 7.25 41.45 L 15.80 50.00 L 7.25 58.55 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_464" d="M 2.97, 50.00 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_465" d="M 5.57 24.35 L 17.25 21.22 L 20.38 32.90 L 8.70 36.03 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_466" d="M 8.70, 28.63 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_467" d="M 24.35 5.57 L 36.03 8.70 L 32.90 20.38 L 21.22 17.25 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_468" d="M 24.35, 12.98 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_469" d="M 50.00 -1.30 L 58.55 7.25 L 50.00 15.80 L 41.45 7.25 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_470" d="M 45.72, 7.25 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_471" d="M 75.65 5.57 L 78.78 17.25 L 67.10 20.38 L 63.97 8.70 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_472" d="M 67.10, 12.98 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_473" d="M 94.43 24.35 L 91.30 36.03 L 79.62 32.90 L 82.75 21.22 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_474" d="M 82.75, 28.62 a 4.28,4.28 0 1,0 8.55,0 a 4.28,4.28 0 1,0 -8.55,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_475" d="M 5.00, 50.00 a 45.00,45.00 0 1,0 90.00,0 a 45.00,45.00 0 1,0 -90.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_476" d="M 104.00 50.00 L 97.78 58.56 L 87.72 55.29 L 87.72 44.71 L 97.78 41.44 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_477" d="M 90.50, 50.00 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_478" d="M 96.77 77.00 L 87.10 81.30 L 80.02 73.44 L 85.31 64.28 L 95.66 66.48 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_479" d="M 84.47, 72.50 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_480" d="M 77.00 96.77 L 66.48 95.66 L 64.28 85.31 L 73.44 80.02 L 81.30 87.10 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_481" d="M 68.00, 88.97 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_482" d="M 50.00 104.00 L 41.44 97.78 L 44.71 87.72 L 55.29 87.72 L 58.56 97.78 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_483" d="M 45.50, 95.00 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_484" d="M 23.00 96.77 L 18.70 87.10 L 26.56 80.02 L 35.72 85.31 L 33.52 95.66 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_485" d="M 23.00, 88.97 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_486" d="M 3.23 77.00 L 4.34 66.48 L 14.69 64.28 L 19.98 73.44 L 12.90 81.30 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_487" d="M 6.53, 72.50 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_488" d="M -4.00 50.00 L 2.22 41.44 L 12.28 44.71 L 12.28 55.29 L 2.22 58.56 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_489" d="M 0.50, 50.00 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_490" d="M 3.23 23.00 L 12.90 18.70 L 19.98 26.56 L 14.69 35.72 L 4.34 33.52 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_491" d="M 6.53, 27.50 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_492" d="M 23.00 3.23 L 33.52 4.34 L 35.72 14.69 L 26.56 19.98 L 18.70 12.90 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_493" d="M 23.00, 11.03 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_494" d="M 50.00 -4.00 L 58.56 2.22 L 55.29 12.28 L 44.71 12.28 L 41.44 2.22 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_495" d="M 45.50, 5.00 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_496" d="M 77.00 3.23 L 81.30 12.90 L 73.44 19.98 L 64.28 14.69 L 66.48 4.34 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_497" d="M 68.00, 11.03 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_498" d="M 96.77 23.00 L 95.66 33.52 L 85.31 35.72 L 80.02 26.56 L 87.10 18.70 Z" stroke="black" stroke-width="0.5" fill="none" />
+  <path id="path_499" d="M 84.47, 27.50 a 4.50,4.50 0 1,0 9.00,0 a 4.50,4.50 0 1,0 -9.00,0" stroke="black" stroke-width="0.5" fill="none" />
+</svg>

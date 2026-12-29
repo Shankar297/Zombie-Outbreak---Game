@@ -1,0 +1,64 @@
+{
+  "food": [
+    { "id": "🍎", "cost": "free", "requiredDay": 1 },
+    { "id": "🥕", "cost": "free", "requiredDay": 1 },
+    { "id": "🍔", "cost": "ad", "requiredDay": 2 },
+    { "id": "🍕", "cost": "ad", "requiredDay": 3 },
+    { "id": "🌮", "cost": "ad", "requiredDay": 4 },
+    { "id": "🍣", "cost": "ad", "requiredDay": 5 },
+    { "id": "🍖", "cost": "ad", "requiredDay": 6 },
+    { "id": "🦴", "cost": "ad", "requiredDay": 7 },
+    { "id": "🍉", "cost": "ad", "requiredDay": 8 },
+    { "id": "🐟", "cost": "ad", "requiredDay": 9 },
+    { "id": "🍦", "cost": "ad", "requiredDay": 10 },
+    { "id": "🍰", "cost": "ad", "requiredDay": 12 },
+    { "id": "🍩", "cost": "ad", "requiredDay": 15 }
+  ],
+  "toys": [
+    { "id": "⚽", "cost": "free", "requiredDay": 1 },
+    { "id": "🧶", "cost": "free", "requiredDay": 1 },
+    { "id": "🎾", "cost": "ad", "requiredDay": 2 },
+    { "id": "🪀", "cost": "ad", "requiredDay": 4 },
+    { "id": "🧸", "cost": "ad", "requiredDay": 5 },
+    { "id": "🪁", "cost": "ad", "requiredDay": 7 },
+    { "id": "🎮", "cost": "ad", "requiredDay": 10 },
+    { "id": "🔔", "cost": "ad", "requiredDay": 12 },
+    { "id": "🎺", "cost": "ad", "requiredDay": 15 },
+    { "id": "🪇", "cost": "ad", "requiredDay": 18 }
+  ],
+  "clothes": [
+    { "id": "none", "cost": "free", "requiredDay": 1 },
+    { "id": "🎀", "cost": "free", "requiredDay": 1 },
+    { "id": "🎩", "cost": "ad", "requiredDay": 3 },
+    { "id": "🧢", "cost": "ad", "requiredDay": 5 },
+    { "id": "👓", "cost": "ad", "requiredDay": 7 },
+    { "id": "🕶️", "cost": "ad", "requiredDay": 10 },
+    { "id": "🧣", "cost": "ad", "requiredDay": 12 },
+    { "id": "👑", "cost": "ad", "requiredDay": 20 }
+  ],
+  "pets": [
+    { "id": "🐱", "cost": "free", "requiredDay": 1 },
+    { "id": "🐶", "cost": "ad", "requiredDay": 5 },
+    { "id": "🐰", "cost": "ad", "requiredDay": 10 },
+    { "id": "🐹", "cost": "ad", "requiredDay": 15 },
+    { "id": "🦊", "cost": "ad", "requiredDay": 20 },
+    { "id": "🐼", "cost": "ad", "requiredDay": 25 },
+    { "id": "🐯", "cost": "ad", "requiredDay": 30 },
+    { "id": "🐸", "cost": "ad", "requiredDay": 35 },
+    { "id": "🐷", "cost": "ad", "requiredDay": 40 },
+    { "id": "🐵", "cost": "ad", "requiredDay": 45 },
+    { "id": "🐻", "cost": "ad", "requiredDay": 50 }
+  ],
+  "misc": [
+    { "id": "🌻", "cost": "free", "requiredDay": 1 },
+    { "id": "🌧️", "cost": "free", "requiredDay": 1 },
+    { "id": "☂️", "cost": "ad", "requiredDay": 2 },
+    { "id": "🎈", "cost": "ad", "requiredDay": 3 },
+    { "id": "⭐", "cost": "ad", "requiredDay": 4 },
+    { "id": "🎁", "cost": "ad", "requiredDay": 5 },
+    { "id": "🌈", "cost": "ad", "requiredDay": 6 },
+    { "id": "❄️", "cost": "ad", "requiredDay": 7 },
+    { "id": "🍁", "cost": "ad", "requiredDay": 8 },
+    { "id": "🍄", "cost": "ad", "requiredDay": 10 }
+  ]
+}

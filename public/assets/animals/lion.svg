@@ -1,0 +1,8 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- A very simple lion face -->
+  <path id="mane" d="M10,50 A40,40 0 1,1 90,50 A40,40 0 1,1 10,50 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <path id="face" d="M25,50 A25,25 0 1,1 75,50 A25,25 0 1,1 25,50 Z" fill="#ffffff" stroke="black" stroke-width="2"/>
+  <circle id="eyeL" cx="40" cy="40" r="4" fill="#000000" />
+  <circle id="eyeR" cx="60" cy="40" r="4" fill="#000000" />
+  <path id="mouth" d="M40,65 Q50,75 60,65" fill="#ffffff" stroke="black" stroke-width="2"/>
+</svg>
